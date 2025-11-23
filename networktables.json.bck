@@ -1,0 +1,34 @@
+[
+  {
+    "name": "/Preferences/drivepid.mm.kp",
+    "type": "double",
+    "value": 0.0,
+    "properties": {
+      "persistent": true
+    }
+  },
+  {
+    "name": "/Preferences/drivepid.mm.ki",
+    "type": "double",
+    "value": 0.0,
+    "properties": {
+      "persistent": true
+    }
+  },
+  {
+    "name": "/Preferences/drivepid.mm.kd",
+    "type": "double",
+    "value": 0.0,
+    "properties": {
+      "persistent": true
+    }
+  },
+  {
+    "name": "/Preferences/drivepid.mm.kff",
+    "type": "double",
+    "value": 0.0030922426376491785,
+    "properties": {
+      "persistent": true
+    }
+  }
+]
